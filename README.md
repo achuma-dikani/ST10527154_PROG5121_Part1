@@ -17,7 +17,7 @@ There are three project files which are: login.java, mainApp.java, loginTest.jav
 
 ### Login.java
 It checks if the username is valid and must not have more than 5 characters, it must contain an underscore.
-It also checks the password if it contains atleast 8 characters, a capital letter, number, and a special character.
+It also checks the password contains atleast 8 characters, a capital letter, number, and a special character.
 It checks if the phone number is valid and must start with +27.
 
 ### MainApp.java
@@ -29,4 +29,4 @@ This is where the username, password and phone number is tested if it's valid or
 ---
 
 ## Summary of project files
-The method created checks what the user types, if these requirements are met by the user, then  it is accepted, if not it is rejected.
+The methods created checks what the user types, if these requirements are met by the user, then  it is accepted, if not it is rejected.
