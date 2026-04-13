@@ -1,9 +1,9 @@
 # Chat Application- Part 1
 
 ## Student infortmation
--Name: Achuma 
--Student Number: ST10527154 
--Module: PROG5121 
+-Name: Achuma  
+-Student Number: ST10527154  
+-Module: PROG5121  
 
 ---
 
