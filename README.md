@@ -9,7 +9,7 @@
 
 ## Project Information
 This is a login system that let users register and log in. It checks if the information the users enter is correct and uses tests to make sure everything works properly and is secure.
-There are three project files which are: login.java, mainApp.java, loginTest.java.
+There are three project files which are: login.java, mainApp.java, loginTest.java
 
 ---
 
